@@ -1,8 +1,8 @@
 {
-  "asof": "2026-12-04T05:15:27+08:00",
+  "asof": "2026-12-04T09:37:24+08:00",
   "timezone": "Asia/Taipei",
   "mode": "online",
-  "update_mode": "us_close",
+  "update_mode": "intraday",
   "data": {
     "quote": [
       {
@@ -251750,7 +251750,7 @@
       "ratio": 6.625514403292181,
       "up_share": 82.47950819672131,
       "net_advances": 1367,
-      "ad_line": -29701,
+      "ad_line": -28334,
       "twse": {
         "up": 907,
         "down": 111,
@@ -254132,9 +254132,9 @@
       "url": "https://mis.twse.com.tw/stock/api/getStockInfo.jsp?ex_ch=tse_t00.tw%7Cotc_o00.tw&json=1&delay=0",
       "observed_at": "2026-12-02",
       "retrieved_at": "2026-12-03T06:15:37+08:00",
-      "attempted_at": "2026-12-03T06:15:37+08:00",
-      "status": "ok",
-      "error": null,
+      "attempted_at": "2026-12-04T09:37:24+08:00",
+      "status": "error",
+      "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>",
       "frequency": "盤中報價（來源時間為準）",
       "interval": "交易日 09:00–13:30 每 10 分鐘"
     },
