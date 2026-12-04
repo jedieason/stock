@@ -1,31 +1,31 @@
 {
-  "asof": "2026-12-04T18:51:42+08:00",
+  "asof": "2026-12-04T21:36:37+08:00",
   "timezone": "Asia/Taipei",
   "mode": "online",
-  "update_mode": "us_close",
+  "update_mode": "intraday",
   "data": {
     "quote": [
       {
-        "date": "2026-12-02",
+        "date": "2026-12-04",
         "time": "13:33:00",
         "symbol": "t00",
         "name": "發行量加權股價指數",
-        "close": 41252.01,
-        "previous": 41540.04,
-        "open": 42262.38,
-        "high": 42655.36,
-        "low": 40884.15
+        "close": 40963.46,
+        "previous": 42043.09,
+        "open": 42348.64,
+        "high": 42466.63,
+        "low": 40937.9
       },
       {
-        "date": "2026-12-02",
+        "date": "2026-12-04",
         "time": "13:33:00",
         "symbol": "o00",
         "name": "櫃買指數",
-        "close": 310.92,
-        "previous": 317.46,
-        "open": 320.28,
-        "high": 329.05,
-        "low": 307.84
+        "close": 317.9,
+        "previous": 324.92,
+        "open": 326.04,
+        "high": 330.44,
+        "low": 317.67
       }
     ],
     "fmt": [
@@ -251792,7 +251792,7 @@
       "ratio": 6.625514403292181,
       "up_share": 82.47950819672131,
       "net_advances": 1367,
-      "ad_line": -26967,
+      "ad_line": -25600,
       "twse": {
         "up": 907,
         "down": 111,
@@ -254172,11 +254172,11 @@
       "id": "quote",
       "title": "台股盤中指數",
       "url": "https://mis.twse.com.tw/stock/api/getStockInfo.jsp?ex_ch=tse_t00.tw%7Cotc_o00.tw&json=1&delay=0",
-      "observed_at": "2026-12-02",
-      "retrieved_at": "2026-12-03T06:15:37+08:00",
-      "attempted_at": "2026-12-04T09:37:24+08:00",
-      "status": "error",
-      "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>",
+      "observed_at": "2026-12-04",
+      "retrieved_at": "2026-12-04T21:36:37+08:00",
+      "attempted_at": "2026-12-04T21:36:37+08:00",
+      "status": "ok",
+      "error": null,
       "frequency": "盤中報價（來源時間為準）",
       "interval": "交易日 09:00–13:30 每 10 分鐘"
     },
