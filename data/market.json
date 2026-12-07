@@ -1,31 +1,31 @@
 {
-  "asof": "2026-12-05T11:11:52+08:00",
+  "asof": "2026-12-07T17:15:43+08:00",
   "timezone": "Asia/Taipei",
   "mode": "online",
-  "update_mode": "us_close",
+  "update_mode": "intraday",
   "data": {
     "quote": [
       {
-        "date": "2026-12-04",
+        "date": "2026-12-07",
         "time": "13:33:00",
         "symbol": "t00",
         "name": "發行量加權股價指數",
-        "close": 40963.46,
-        "previous": 42043.09,
-        "open": 42348.64,
-        "high": 42466.63,
-        "low": 40937.9
+        "close": 38886.28,
+        "previous": 40963.46,
+        "open": 40456.67,
+        "high": 40456.67,
+        "low": 38886.28
       },
       {
-        "date": "2026-12-04",
+        "date": "2026-12-07",
         "time": "13:33:00",
         "symbol": "o00",
         "name": "櫃買指數",
-        "close": 317.9,
-        "previous": 324.92,
-        "open": 326.04,
-        "high": 330.44,
-        "low": 317.67
+        "close": 300.13,
+        "previous": 317.9,
+        "open": 315.46,
+        "high": 315.46,
+        "low": 297.17
       }
     ],
     "fmt": [
@@ -270789,7 +270789,7 @@
     "vix_date": "2026-12-04",
     "vix_pct": 0.8452380952380952,
     "vixratio": 0.961401952085182,
-    "calendar_age_days": 1
+    "calendar_age_days": 3
   },
   "indicators": {
     "1": {
@@ -270880,7 +270880,7 @@
       "ratio": 0.44238517324738114,
       "up_share": 28.298969072164947,
       "net_advances": -692,
-      "ad_line": -26984,
+      "ad_line": -27676,
       "twse": {
         "up": 275,
         "down": 715,
@@ -272379,7 +272379,7 @@
       "caveat": "暫時壓盤、長假累積外盤跌幅；不假設每次都是主力壓盤",
       "group": "槓桿與籌碼",
       "status": "可觀測",
-      "value": "距月結算（12/16）倒數 11 天 / 週結算倒數 4 天",
+      "value": "距月結算（12/16）倒數 9 天 / 週結算倒數 2 天",
       "observed_at": "2026-12-03",
       "sources": [
         {
@@ -273260,9 +273260,9 @@
       "id": "quote",
       "title": "台股盤中指數",
       "url": "https://mis.twse.com.tw/stock/api/getStockInfo.jsp?ex_ch=tse_t00.tw%7Cotc_o00.tw&json=1&delay=0",
-      "observed_at": "2026-12-04",
-      "retrieved_at": "2026-12-04T21:36:37+08:00",
-      "attempted_at": "2026-12-04T21:36:37+08:00",
+      "observed_at": "2026-12-07",
+      "retrieved_at": "2026-12-07T17:15:43+08:00",
+      "attempted_at": "2026-12-07T17:15:43+08:00",
       "status": "ok",
       "error": null,
       "frequency": "盤中報價（來源時間為準）",
