@@ -1,8 +1,8 @@
 {
-  "asof": "2026-12-11T08:29:23+08:00",
+  "asof": "2026-12-11T19:13:54+08:00",
   "timezone": "Asia/Taipei",
   "mode": "online",
-  "update_mode": "daily_close",
+  "update_mode": "us_close",
   "data": {
     "quote": [
       {
@@ -41735,10 +41735,6 @@
     ],
     "vix": [
       {
-        "date": "2023-11-03",
-        "value": 14.91
-      },
-      {
         "date": "2023-11-06",
         "value": 14.89
       },
@@ -44933,13 +44929,13 @@
       {
         "date": "2026-12-09",
         "value": 20.73
+      },
+      {
+        "date": "2026-12-10",
+        "value": 26.23
       }
     ],
     "vix3m": [
-      {
-        "date": "2023-10-03",
-        "value": 20.41
-      },
       {
         "date": "2023-10-04",
         "value": 19.52
@@ -48135,13 +48131,13 @@
       {
         "date": "2026-12-09",
         "value": 22.08
+      },
+      {
+        "date": "2026-12-10",
+        "value": 25.83
       }
     ],
     "vvix": [
-      {
-        "date": "2023-10-03",
-        "value": 104.39
-      },
       {
         "date": "2023-10-04",
         "value": 95.58
@@ -51337,17 +51333,13 @@
       {
         "date": "2026-12-09",
         "value": 99.33
+      },
+      {
+        "date": "2026-12-10",
+        "value": 115.52
       }
     ],
     "SPY": [
-      {
-        "date": "2025-07-28",
-        "close": 628.4,
-        "open": 637.48,
-        "high": 638.04,
-        "low": 635.54,
-        "volume": 54917100.0
-      },
       {
         "date": "2025-07-29",
         "close": 626.74,
@@ -51974,7 +51966,7 @@
       },
       {
         "date": "2025-11-17",
-        "close": 658.57,
+        "close": 658.56,
         "open": 669.7,
         "high": 673.71,
         "low": 662.17,
@@ -54106,18 +54098,18 @@
         "open": 722.22,
         "high": 727.64,
         "low": 714.55,
-        "volume": 46348000.0
+        "volume": 46578800.0
+      },
+      {
+        "date": "2026-12-10",
+        "close": 703.5,
+        "open": 717.96,
+        "high": 725.58,
+        "low": 702.75,
+        "volume": 69569000.0
       }
     ],
     "QQQ": [
-      {
-        "date": "2025-07-28",
-        "close": 564.83,
-        "open": 567.74,
-        "high": 569.04,
-        "low": 566.87,
-        "volume": 31498700.0
-      },
       {
         "date": "2025-07-29",
         "close": 563.95,
@@ -56876,18 +56868,18 @@
         "open": 646.68,
         "high": 655.39,
         "low": 641.4,
-        "volume": 44451600.0
+        "volume": 44792400.0
+      },
+      {
+        "date": "2026-12-10",
+        "close": 632.6,
+        "open": 646.71,
+        "high": 657.43,
+        "low": 631.66,
+        "volume": 57969800.0
       }
     ],
     "SOXX": [
-      {
-        "date": "2025-07-28",
-        "close": 81.48,
-        "open": 81.4,
-        "high": 82.0,
-        "low": 81.3,
-        "volume": 19299000.0
-      },
       {
         "date": "2025-07-29",
         "close": 81.63,
@@ -59646,7 +59638,15 @@
         "open": 130.16,
         "high": 135.88,
         "low": 130.1,
-        "volume": 29688800.0
+        "volume": 29923900.0
+      },
+      {
+        "date": "2026-12-10",
+        "close": 128.74,
+        "open": 133.55,
+        "high": 137.2,
+        "low": 128.56,
+        "volume": 49640400.0
       }
     ],
     "treasury": [
@@ -61059,6 +61059,12 @@
         "y2": 4.78,
         "y10": 4.92,
         "y30": 5.31
+      },
+      {
+        "date": "2026-12-10",
+        "y2": 4.78,
+        "y10": 4.93,
+        "y30": 5.3
       }
     ],
     "market": {
@@ -300102,12 +300108,12 @@
       {
         "date": "2026-12-10",
         "taiwan_vix": 40.6,
-        "cboe_vix": 20.73
+        "cboe_vix": 26.23
       }
     ],
     "theme_rotation": {
       "snapshot_url": "data/rotation.json.gz",
-      "attempted_at": "2026-12-11T08:28:13.768950+08:00",
+      "attempted_at": "2026-12-11T19:13:08.256262+08:00",
       "version": 1
     }
   },
@@ -300142,7 +300148,7 @@
     "low20_held": true,
     "tsmc_vol_share": 0.09889043096106859,
     "top6_vol_share": 0.17530966926473188,
-    "spy_r5": -0.01909698725062936,
+    "spy_r5": -0.048269704266890257,
     "tr10_chg5": -0.15000000000000036,
     "margin": 4334.0343,
     "margin5": -0.010250214347414466,
@@ -300151,11 +300157,11 @@
     "margin_repay": 4.35277,
     "short_balance": 198538.0,
     "short_buy": 11360.0,
-    "vix": 20.73,
-    "vix5": 0.13838550247116976,
-    "vix_date": "2026-12-09",
-    "vix_pct": 0.7976190476190477,
-    "vixratio": 0.9388586956521741,
+    "vix": 26.23,
+    "vix5": 0.42091007583965334,
+    "vix_date": "2026-12-10",
+    "vix_pct": 0.9404761904761905,
+    "vixratio": 1.0154858691444058,
     "calendar_age_days": 1
   },
   "indicators": {
@@ -300247,7 +300253,7 @@
       "ratio": 1.8459069020866774,
       "up_share": 59.554634904194714,
       "net_advances": 527,
-      "ad_line": -30191,
+      "ad_line": -29664,
       "twse": {
         "up": 853,
         "down": 145,
@@ -300282,11 +300288,11 @@
       "name": "新高／新低廣度",
       "status": "expanding",
       "status_label": "新高擴張",
-      "summary": "創 52 週新高 46 家 · 創新低 5 家 · 淨新高 +41 家 (+65)",
+      "summary": "創 52 週新高 46 家 · 創新低 5 家 · 淨新高 +41 家 (+0)",
       "high52": 46,
       "low52": 5,
       "net_high52": 41,
-      "net_change5": 65
+      "net_change5": 0
     },
     "6": {
       "id": "6",
@@ -300365,9 +300371,9 @@
       "name": "題材輪動",
       "status": "observing",
       "status_label": "價格訊號",
-      "summary": "趨勢候選：台 18 群／美 6 群 · 另列防禦輪動與反彈修復",
+      "summary": "趨勢候選：台 18 群／美 2 群 · 另列防禦輪動與反彈修復",
       "leading_count": 18,
-      "us_leading_count": 6,
+      "us_leading_count": 2,
       "total_sectors": 343,
       "top_sectors": [
         {
@@ -300498,14 +300504,14 @@
       "name": "恐慌程度",
       "status": "calm",
       "status_label": "避險需求升溫",
-      "summary": "臺指 VIX 40.60 (歷史百分位 73.5%) · 美股 VIX 20.73 · 避險需求升溫",
+      "summary": "臺指 VIX 40.60 (歷史百分位 73.5%) · 美股 VIX 26.23 · 避險需求升溫",
       "taiwan_vix": 40.6,
       "taiwan_vix_chg5": 0.0160160160160161,
       "taiwan_vix_pct252": 0.7352941176470589,
-      "cboe_vix": 20.73,
-      "cboe_vix_pct252": 0.7976190476190477,
-      "vix_ratio": 0.9388586956521741,
-      "vvix": 99.33
+      "cboe_vix": 26.23,
+      "cboe_vix_pct252": 0.9404761904761905,
+      "vix_ratio": 1.0154858691444058,
+      "vvix": 115.52
     },
     "13": {
       "id": "13",
@@ -300628,32 +300634,32 @@
       "group": "價格與廣度",
       "status": "代理",
       "value": "SPY / QQQ / SOXX 調整後日價",
-      "observed_at": "2026-12-09",
+      "observed_at": "2026-12-10",
       "sources": [
         {
           "id": "SPY",
           "title": "SPY ETF歷史",
-          "url": "https://api.finmindtrade.com/api/v4/data?dataset=USStockPrice&start_date=2025-07-28&end_date=2026-12-10&data_id=SPY",
-          "observed_at": "2026-12-09",
-          "retrieved_at": "2026-12-10T18:02:07+08:00",
+          "url": "https://api.finmindtrade.com/api/v4/data?dataset=USStockPrice&start_date=2025-07-29&end_date=2026-12-11&data_id=SPY",
+          "observed_at": "2026-12-10",
+          "retrieved_at": "2026-12-11T19:13:08+08:00",
           "status": "ok",
           "error": null
         },
         {
           "id": "QQQ",
           "title": "QQQ ETF歷史",
-          "url": "https://api.finmindtrade.com/api/v4/data?dataset=USStockPrice&start_date=2025-07-28&end_date=2026-12-10&data_id=QQQ",
-          "observed_at": "2026-12-09",
-          "retrieved_at": "2026-12-10T18:02:07+08:00",
+          "url": "https://api.finmindtrade.com/api/v4/data?dataset=USStockPrice&start_date=2025-07-29&end_date=2026-12-11&data_id=QQQ",
+          "observed_at": "2026-12-10",
+          "retrieved_at": "2026-12-11T19:13:08+08:00",
           "status": "ok",
           "error": null
         },
         {
           "id": "SOXX",
           "title": "SOXX ETF歷史",
-          "url": "https://api.finmindtrade.com/api/v4/data?dataset=USStockPrice&start_date=2025-07-28&end_date=2026-12-10&data_id=SOXX",
-          "observed_at": "2026-12-09",
-          "retrieved_at": "2026-12-10T18:02:07+08:00",
+          "url": "https://api.finmindtrade.com/api/v4/data?dataset=USStockPrice&start_date=2025-07-29&end_date=2026-12-11&data_id=SOXX",
+          "observed_at": "2026-12-10",
+          "retrieved_at": "2026-12-11T19:13:08+08:00",
           "status": "ok",
           "error": null
         }
@@ -300661,11 +300667,11 @@
       "missing_reason": "ETF代理，不是SPX／NDX／SOX指數。",
       "published_at": null,
       "known_at": null,
-      "retrieved_at": "2026-12-10T18:02:07+08:00",
+      "retrieved_at": "2026-12-11T19:13:08+08:00",
       "source_url": [
-        "https://api.finmindtrade.com/api/v4/data?dataset=USStockPrice&start_date=2025-07-28&end_date=2026-12-10&data_id=SPY",
-        "https://api.finmindtrade.com/api/v4/data?dataset=USStockPrice&start_date=2025-07-28&end_date=2026-12-10&data_id=QQQ",
-        "https://api.finmindtrade.com/api/v4/data?dataset=USStockPrice&start_date=2025-07-28&end_date=2026-12-10&data_id=SOXX"
+        "https://api.finmindtrade.com/api/v4/data?dataset=USStockPrice&start_date=2025-07-29&end_date=2026-12-11&data_id=SPY",
+        "https://api.finmindtrade.com/api/v4/data?dataset=USStockPrice&start_date=2025-07-29&end_date=2026-12-11&data_id=QQQ",
+        "https://api.finmindtrade.com/api/v4/data?dataset=USStockPrice&start_date=2025-07-29&end_date=2026-12-11&data_id=SOXX"
       ],
       "unit": "依來源：點／%／家／億元",
       "universe": "台股為主；美股與全球風險為背景",
@@ -301896,15 +301902,15 @@
       "caveat": "美國SPX未來30日隱含波動，不是台股本地VIX；盤中50與收盤不能混比較",
       "group": "波動與敘事",
       "status": "可觀測",
-      "value": "20.73",
-      "observed_at": "2026-12-09",
+      "value": "26.23",
+      "observed_at": "2026-12-10",
       "sources": [
         {
           "id": "vix",
           "title": "Cboe VIX",
           "url": "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
-          "observed_at": "2026-12-09",
-          "retrieved_at": "2026-12-10T18:02:07+08:00",
+          "observed_at": "2026-12-10",
+          "retrieved_at": "2026-12-11T19:13:07+08:00",
           "status": "ok",
           "error": null
         }
@@ -301912,7 +301918,7 @@
       "missing_reason": null,
       "published_at": null,
       "known_at": null,
-      "retrieved_at": "2026-12-10T18:02:07+08:00",
+      "retrieved_at": "2026-12-11T19:13:07+08:00",
       "source_url": [
         "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv"
       ],
@@ -301929,15 +301935,15 @@
       "caveat": "不用單一35/50門檻跨年代斷言末跌；高VIX不是買入開關",
       "group": "波動與敘事",
       "status": "可觀測",
-      "value": "252日分位 79.76%",
-      "observed_at": "2026-12-09",
+      "value": "252日分位 94.05%",
+      "observed_at": "2026-12-10",
       "sources": [
         {
           "id": "vix",
           "title": "Cboe VIX",
           "url": "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
-          "observed_at": "2026-12-09",
-          "retrieved_at": "2026-12-10T18:02:07+08:00",
+          "observed_at": "2026-12-10",
+          "retrieved_at": "2026-12-11T19:13:07+08:00",
           "status": "ok",
           "error": null
         }
@@ -301945,7 +301951,7 @@
       "missing_reason": null,
       "published_at": null,
       "known_at": null,
-      "retrieved_at": "2026-12-10T18:02:07+08:00",
+      "retrieved_at": "2026-12-11T19:13:07+08:00",
       "source_url": [
         "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv"
       ],
@@ -301962,15 +301968,15 @@
       "caveat": "VIX/VIX3M是兩種現貨期限指數比，不能稱為VX期貨contango",
       "group": "波動與敘事",
       "status": "可觀測",
-      "value": "VIX/VIX3M 0.94",
-      "observed_at": "2026-12-09",
+      "value": "VIX/VIX3M 1.02",
+      "observed_at": "2026-12-10",
       "sources": [
         {
           "id": "vix3m",
           "title": "Cboe VIX3M",
           "url": "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX3M_History.csv",
-          "observed_at": "2026-12-09",
-          "retrieved_at": "2026-12-10T18:02:07+08:00",
+          "observed_at": "2026-12-10",
+          "retrieved_at": "2026-12-11T19:13:07+08:00",
           "status": "ok",
           "error": null
         }
@@ -301978,7 +301984,7 @@
       "missing_reason": null,
       "published_at": null,
       "known_at": null,
-      "retrieved_at": "2026-12-10T18:02:07+08:00",
+      "retrieved_at": "2026-12-11T19:13:07+08:00",
       "source_url": [
         "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX3M_History.csv"
       ],
@@ -301995,15 +302001,15 @@
       "caveat": "波動風險集中；與VIX高度相關，不能各自當獨立投票",
       "group": "波動與敘事",
       "status": "部分",
-      "value": "VVIX 99.33",
-      "observed_at": "2026-12-09",
+      "value": "VVIX 115.52",
+      "observed_at": "2026-12-10",
       "sources": [
         {
           "id": "vvix",
           "title": "Cboe VVIX",
           "url": "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VVIX_History.csv",
-          "observed_at": "2026-12-09",
-          "retrieved_at": "2026-12-10T18:02:06+08:00",
+          "observed_at": "2026-12-10",
+          "retrieved_at": "2026-12-11T19:13:07+08:00",
           "status": "ok",
           "error": null
         }
@@ -302011,7 +302017,7 @@
       "missing_reason": "VVIX已接通，VIX9D未接通。",
       "published_at": null,
       "known_at": null,
-      "retrieved_at": "2026-12-10T18:02:06+08:00",
+      "retrieved_at": "2026-12-11T19:13:07+08:00",
       "source_url": [
         "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VVIX_History.csv"
       ],
@@ -302458,14 +302464,14 @@
       "group": "產業與總體",
       "status": "部分",
       "value": "美債2 / 10 / 30年殖利率",
-      "observed_at": "2026-12-09",
+      "observed_at": "2026-12-10",
       "sources": [
         {
           "id": "treasury",
           "title": "美國財政部殖利率",
           "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
-          "observed_at": "2026-12-09",
-          "retrieved_at": "2026-12-10T18:02:06+08:00",
+          "observed_at": "2026-12-10",
+          "retrieved_at": "2026-12-11T19:13:07+08:00",
           "status": "ok",
           "error": null
         }
@@ -302473,7 +302479,7 @@
       "missing_reason": "未接Fed政策利率與修訂版本。",
       "published_at": null,
       "known_at": null,
-      "retrieved_at": "2026-12-10T18:02:06+08:00",
+      "retrieved_at": "2026-12-11T19:13:07+08:00",
       "source_url": [
         "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026"
       ],
@@ -302544,15 +302550,15 @@
       "caveat": "可能為補繳賣出防守資產；相關不證因果，不採陰謀論代替資料",
       "group": "產業與總體",
       "status": "代理",
-      "value": "SPY 5日 -1.91% / 10Y殖利率 -15 bps（未見共跌變現潮）",
-      "observed_at": "2026-12-09",
+      "value": "SPY 5日 -4.83% / 10Y殖利率 -15 bps（未見共跌變現潮）",
+      "observed_at": "2026-12-10",
       "sources": [
         {
           "id": "SPY",
           "title": "SPY ETF歷史",
-          "url": "https://api.finmindtrade.com/api/v4/data?dataset=USStockPrice&start_date=2025-07-28&end_date=2026-12-10&data_id=SPY",
-          "observed_at": "2026-12-09",
-          "retrieved_at": "2026-12-10T18:02:07+08:00",
+          "url": "https://api.finmindtrade.com/api/v4/data?dataset=USStockPrice&start_date=2025-07-29&end_date=2026-12-11&data_id=SPY",
+          "observed_at": "2026-12-10",
+          "retrieved_at": "2026-12-11T19:13:08+08:00",
           "status": "ok",
           "error": null
         },
@@ -302560,8 +302566,8 @@
           "id": "treasury",
           "title": "美國財政部殖利率",
           "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
-          "observed_at": "2026-12-09",
-          "retrieved_at": "2026-12-10T18:02:06+08:00",
+          "observed_at": "2026-12-10",
+          "retrieved_at": "2026-12-11T19:13:07+08:00",
           "status": "ok",
           "error": null
         }
@@ -302569,9 +302575,9 @@
       "missing_reason": "以美股SPY與10年期美債殖利率同向變化判定跨資產變現與流動性壓力。",
       "published_at": null,
       "known_at": null,
-      "retrieved_at": "2026-12-10T18:02:07+08:00",
+      "retrieved_at": "2026-12-11T19:13:08+08:00",
       "source_url": [
-        "https://api.finmindtrade.com/api/v4/data?dataset=USStockPrice&start_date=2025-07-28&end_date=2026-12-10&data_id=SPY",
+        "https://api.finmindtrade.com/api/v4/data?dataset=USStockPrice&start_date=2025-07-29&end_date=2026-12-11&data_id=SPY",
         "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026"
       ],
       "unit": "依來源：仟元／倍／%／匯率",
@@ -302831,9 +302837,9 @@
       "id": "vix",
       "title": "Cboe VIX",
       "url": "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
-      "observed_at": "2026-12-09",
-      "retrieved_at": "2026-12-10T18:02:07+08:00",
-      "attempted_at": "2026-12-10T18:02:07+08:00",
+      "observed_at": "2026-12-10",
+      "retrieved_at": "2026-12-11T19:13:07+08:00",
+      "attempted_at": "2026-12-11T19:13:07+08:00",
       "status": "ok",
       "error": null,
       "frequency": "美國盤後日頻",
@@ -302843,9 +302849,9 @@
       "id": "vix3m",
       "title": "Cboe VIX3M",
       "url": "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX3M_History.csv",
-      "observed_at": "2026-12-09",
-      "retrieved_at": "2026-12-10T18:02:07+08:00",
-      "attempted_at": "2026-12-10T18:02:07+08:00",
+      "observed_at": "2026-12-10",
+      "retrieved_at": "2026-12-11T19:13:07+08:00",
+      "attempted_at": "2026-12-11T19:13:07+08:00",
       "status": "ok",
       "error": null,
       "frequency": "美國盤後日頻",
@@ -302855,9 +302861,9 @@
       "id": "vvix",
       "title": "Cboe VVIX",
       "url": "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VVIX_History.csv",
-      "observed_at": "2026-12-09",
-      "retrieved_at": "2026-12-10T18:02:06+08:00",
-      "attempted_at": "2026-12-10T18:02:06+08:00",
+      "observed_at": "2026-12-10",
+      "retrieved_at": "2026-12-11T19:13:07+08:00",
+      "attempted_at": "2026-12-11T19:13:07+08:00",
       "status": "ok",
       "error": null,
       "frequency": "美國盤後日頻",
@@ -302866,10 +302872,10 @@
     {
       "id": "SPY",
       "title": "SPY ETF歷史",
-      "url": "https://api.finmindtrade.com/api/v4/data?dataset=USStockPrice&start_date=2025-07-28&end_date=2026-12-10&data_id=SPY",
-      "observed_at": "2026-12-09",
-      "retrieved_at": "2026-12-10T18:02:07+08:00",
-      "attempted_at": "2026-12-10T18:02:07+08:00",
+      "url": "https://api.finmindtrade.com/api/v4/data?dataset=USStockPrice&start_date=2025-07-29&end_date=2026-12-11&data_id=SPY",
+      "observed_at": "2026-12-10",
+      "retrieved_at": "2026-12-11T19:13:08+08:00",
+      "attempted_at": "2026-12-11T19:13:08+08:00",
       "status": "ok",
       "error": null,
       "frequency": "美國盤後日頻",
@@ -302878,10 +302884,10 @@
     {
       "id": "QQQ",
       "title": "QQQ ETF歷史",
-      "url": "https://api.finmindtrade.com/api/v4/data?dataset=USStockPrice&start_date=2025-07-28&end_date=2026-12-10&data_id=QQQ",
-      "observed_at": "2026-12-09",
-      "retrieved_at": "2026-12-10T18:02:07+08:00",
-      "attempted_at": "2026-12-10T18:02:07+08:00",
+      "url": "https://api.finmindtrade.com/api/v4/data?dataset=USStockPrice&start_date=2025-07-29&end_date=2026-12-11&data_id=QQQ",
+      "observed_at": "2026-12-10",
+      "retrieved_at": "2026-12-11T19:13:08+08:00",
+      "attempted_at": "2026-12-11T19:13:08+08:00",
       "status": "ok",
       "error": null,
       "frequency": "美國盤後日頻",
@@ -302890,10 +302896,10 @@
     {
       "id": "SOXX",
       "title": "SOXX ETF歷史",
-      "url": "https://api.finmindtrade.com/api/v4/data?dataset=USStockPrice&start_date=2025-07-28&end_date=2026-12-10&data_id=SOXX",
-      "observed_at": "2026-12-09",
-      "retrieved_at": "2026-12-10T18:02:07+08:00",
-      "attempted_at": "2026-12-10T18:02:07+08:00",
+      "url": "https://api.finmindtrade.com/api/v4/data?dataset=USStockPrice&start_date=2025-07-29&end_date=2026-12-11&data_id=SOXX",
+      "observed_at": "2026-12-10",
+      "retrieved_at": "2026-12-11T19:13:08+08:00",
+      "attempted_at": "2026-12-11T19:13:08+08:00",
       "status": "ok",
       "error": null,
       "frequency": "美國盤後日頻",
@@ -302903,9 +302909,9 @@
       "id": "treasury",
       "title": "美國財政部殖利率",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
-      "observed_at": "2026-12-09",
-      "retrieved_at": "2026-12-10T18:02:06+08:00",
-      "attempted_at": "2026-12-10T18:02:06+08:00",
+      "observed_at": "2026-12-10",
+      "retrieved_at": "2026-12-11T19:13:07+08:00",
+      "attempted_at": "2026-12-11T19:13:07+08:00",
       "status": "ok",
       "error": null,
       "frequency": "美國盤後日頻",
@@ -303050,7 +303056,7 @@
       "status": "ok",
       "observed_at": "2026-12-09",
       "retrieved_at": "2026-12-11T08:28:13.768950+08:00",
-      "attempted_at": "2026-12-11T08:28:13.768950+08:00",
+      "attempted_at": "2026-12-11T19:13:08.256262+08:00",
       "frequency": "盤後日頻・還原股價",
       "interval": "台股 15:30、美股 06:00 台北更新；各市場收盤日獨立",
       "error": null,
@@ -303061,13 +303067,13 @@
       "title": "美股題材成分股還原日線",
       "url": "https://finance.yahoo.com/quote/SPY/history/",
       "status": "ok",
-      "observed_at": "2026-12-09",
-      "retrieved_at": "2026-12-10T18:02:07.274373+08:00",
-      "attempted_at": "2026-12-11T08:28:13.768950+08:00",
+      "observed_at": "2026-12-10",
+      "retrieved_at": "2026-12-11T19:13:08.256262+08:00",
+      "attempted_at": "2026-12-11T19:13:08.256262+08:00",
       "frequency": "盤後日頻・還原股價",
       "interval": "台股 15:30、美股 06:00 台北更新；各市場收盤日獨立",
       "error": null,
-      "coverage": "2573/2662"
+      "coverage": "2571/2662"
     }
   ],
   "refresh_seconds": 60
