@@ -1,31 +1,31 @@
 {
-  "asof": "2026-12-30T10:19:09+08:00",
+  "asof": "2026-12-30T15:30:40+08:00",
   "timezone": "Asia/Taipei",
   "mode": "online",
-  "update_mode": "us_close",
+  "update_mode": "intraday",
   "data": {
     "quote": [
       {
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "time": "13:33:00",
         "symbol": "t00",
         "name": "發行量加權股價指數",
-        "close": 38774.44,
-        "previous": 37870.34,
-        "open": 38230.33,
-        "high": 38928.34,
-        "low": 38116.57
+        "close": 39075.91,
+        "previous": 38774.44,
+        "open": 38718.55,
+        "high": 39122.56,
+        "low": 38373.31
       },
       {
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "time": "13:33:00",
         "symbol": "o00",
         "name": "櫃買指數",
-        "close": 300.75,
-        "previous": 288.87,
-        "open": 289.79,
-        "high": 301.39,
-        "low": 289.79
+        "close": 299.96,
+        "previous": 300.75,
+        "open": 300.8,
+        "high": 300.9,
+        "low": 296.8
       }
     ],
     "fmt": [
@@ -335378,7 +335378,7 @@
       "ratio": 4.1571428571428575,
       "up_share": 74.73035439137135,
       "net_advances": 1105,
-      "ad_line": -23798,
+      "ad_line": -22693,
       "twse": {
         "up": 832,
         "down": 167,
@@ -337758,9 +337758,9 @@
       "id": "quote",
       "title": "台股盤中指數",
       "url": "https://mis.twse.com.tw/stock/api/getStockInfo.jsp?ex_ch=tse_t00.tw%7Cotc_o00.tw&json=1&delay=0",
-      "observed_at": "2026-12-29",
-      "retrieved_at": "2026-12-29T15:49:24+08:00",
-      "attempted_at": "2026-12-29T15:49:24+08:00",
+      "observed_at": "2026-12-30",
+      "retrieved_at": "2026-12-30T15:30:40+08:00",
+      "attempted_at": "2026-12-30T15:30:40+08:00",
       "status": "ok",
       "error": null,
       "frequency": "盤中報價（來源時間為準）",
