@@ -1,8 +1,8 @@
 {
-  "asof": "2027-01-01T10:17:27+08:00",
+  "asof": "2027-01-01T15:47:09+08:00",
   "timezone": "Asia/Taipei",
   "mode": "online",
-  "update_mode": "us_close",
+  "update_mode": "intraday",
   "data": {
     "quote": [
       {
@@ -341358,7 +341358,7 @@
       "ratio": 1.274869109947644,
       "up_share": 50.571131879543096,
       "net_advances": 210,
-      "ad_line": -21829,
+      "ad_line": -21619,
       "twse": {
         "up": 554,
         "down": 412,
@@ -343739,8 +343739,8 @@
       "title": "台股盤中指數",
       "url": "https://mis.twse.com.tw/stock/api/getStockInfo.jsp?ex_ch=tse_t00.tw%7Cotc_o00.tw&json=1&delay=0",
       "observed_at": "2026-12-31",
-      "retrieved_at": "2026-12-31T15:34:49+08:00",
-      "attempted_at": "2026-12-31T15:34:49+08:00",
+      "retrieved_at": "2027-01-01T15:47:09+08:00",
+      "attempted_at": "2027-01-01T15:47:09+08:00",
       "status": "ok",
       "error": null,
       "frequency": "盤中報價（來源時間為準）",
